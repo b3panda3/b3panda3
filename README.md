@@ -227,6 +227,6 @@ Have a **hackathon** and need one more team member? Have **freelance work** that
 
 *"Always open to learning new developments of the digital ecosystem."*
 
-**Handcrafted in Markdown. The projects above? Python, TypeScript, Solidity.**
+**Handcrafted in Markdown. The projects above? Python, TypeScript, Solidity, etc.**
 
 </div>
